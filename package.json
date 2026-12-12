@@ -25,8 +25,8 @@
     "eslint": "10.15.0",
     "eslint-plugin-vue": "10.12.1",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "vite": "8.3.8",
-    "vitest": "5.1.1",
+    "vite": "8.4.0",
+    "vitest": "5.1.2",
     "vue-eslint-parser": "10.4.2",
     "vue-tsc": "3.3.14"
   },
